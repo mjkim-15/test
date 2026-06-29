@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>탈모약 급여화 찬반 설문</title>
+<style>
+:root {
+    --bg-page:#eff3f8;
+    --card-bg:#ffffff;
+    --primary-blue:#1d4ed8;
+    --text-title:#0f172a;
+    --text-body:#334155;
+    --border:#cbd5e1;
+}
+body {
+    margin:0;
+    padding:0;
+    background:var(--bg-page);
+    color:var(--text-body);
+    font-family:'Pretendard',-apple-system,BlinkMacSystemFont,system-ui,sans-serif;
+    line-height:1.6;
+}
+.container {
+    max-width:850px;
+    margin:0 auto;
+    padding:60px 20px;
+}
+.issue-briefing {
+    background:#1e293b;
+    color:#fff;
+    padding:45px;
+    border-radius:24px;
+    margin-bottom:50px;
+    box-shadow:0 15px 30px -5px rgba(0,0,0,0.2);
+}
+.issue-briefing h1 {
+    font-size:1.8rem;
+    margin:0 0 16px 0;
+    font-weight:800;
+}
+.issue-briefing p {
+    margin:0;
+    opacity:0.9;
+    word-break:keep-all;
+}
+.survey-card {
+    background:var(--card-bg);
+    border:1px solid var(--border);
+    border-radius:24px;
+    padding:50px;
+    box-shadow:0 15px 30px -5px rgba(0,0,0,0.1);
+}
+.section-title {
+    font-size:1.3rem;
+    font-weight:800;
+    margin-bottom:40px;
+    color:var(--text-title);
+    padding-left:12px;
+    border-left:6px solid var(--primary-blue);
+}
+.question-group {
+    margin-bottom:42px;
+}
+.question-title {
+    font-size:1.08rem;
+    font-weight:700;
+    color:var(--text-title);
+    margin-bottom:15px;
+    display:block;
+}
+input[type="text"], textarea {
+    width:100%;
+    padding:14px;
+    border:1.5px solid var(--border);
+    border-radius:10px;
+    font-size:1rem;
+    box-sizing:border-box;
+    outline:none;
+    background:#f8fafc;
+}
+.radio-group label {
+    display:block;
+    margin-bottom:12px;
+    cursor:pointer;
+    padding:14px 18px;
+    border:1.5px solid #e2e8f0;
+    border-radius:10px;
+    transition:0.2s;
+    background:#fdfdfd;
+}
+.radio-group label:hover {
+    border-color:var(--primary-blue);
+    background:#f0f7ff;
+}
+.radio-group input {
+    margin-right:12px;
+    transform:scale(1.1);
+}
+.submit-btn {
+    background:var(--primary-blue);
+    color:white;
+    border:none;
+    padding:18px 40px;
+    border-radius:12px;
+    font-size:1.1rem;
+    font-weight:700;
+    cursor:pointer;
+    width:100%;
+    transition:0.2s;
+    margin-top:20px;
+}
+.submit-btn:disabled {
+    background:#94a3b8;
+    cursor:not-allowed;
+}
+@media (max-width:600px) {
+    .container { padding:30px 14px; }
+    .issue-briefing, .survey-card { padding:26px; border-radius:18px; }
+    .issue-briefing h1 { font-size:1.45rem; }
+}
+</style>
+</head>
+
+<body>
+<div class="container">
+    <section class="issue-briefing">
+        <h1>이슈 브리핑: 탈모약 급여화, 어떻게 보십니까?</h1>
+        <p>탈모 치료제 건강보험 적용을 둘러싸고 치료 접근성 확대와 건강보험 재정 부담에 대한 의견이 엇갈리고 있습니다. 독자 여러분의 의견을 들려주세요.</p>
+    </section>
+
+    <form class="survey-card" id="survey-form" action="https://script.google.com/macros/s/AKfycbya699AwuskrsQOrFKWWTQJ-DGFMjP1OeJ_9mHfwkEYctqwZhVMiHV9yMHK-Iy5NrX9/exec" method="POST">
+        <div class="section-title">탈모약 급여화 찬반 설문</div>
+
+        <div class="question-group">
+            <span class="question-title">1. 귀하의 소속 또는 직군은 무엇입니까?</span>
+            <input type="text" name="소속_직군" placeholder="예: 제약사, 의료기관, 약국, 환자, 일반 독자 등" required>
+        </div>
+
+        <div class="question-group">
+            <span class="question-title">2. 탈모약 건강보험 급여화에 대해 어떻게 생각하십니까?</span>
+            <div class="radio-group">
+                <label><input type="radio" name="급여화_찬반" value="찬성" required> 찬성한다</label>
+                <label><input type="radio" name="급여화_찬반" value="반대"> 반대한다</label>
+                <label><input type="radio" name="급여화_찬반" value="조건부 찬성"> 조건부로 찬성한다</label>
+                <label><input type="radio" name="급여화_찬반" value="잘 모르겠다"> 잘 모르겠다</label>
+            </div>
+        </div>
+
+        <div class="question-group">
+            <span class="question-title">3. 찬성 또는 조건부 찬성한다면 가장 큰 이유는 무엇입니까?</span>
+            <div class="radio-group">
+                <label><input type="radio" name="찬성_이유" value="치료 접근성 확대"> 환자의 치료 접근성 확대</label>
+                <label><input type="radio" name="찬성_이유" value="삶의 질 개선"> 탈모로 인한 삶의 질 저하 개선</label>
+                <label><input type="radio" name="찬성_이유" value="경제적 부담 완화"> 장기 복용에 따른 경제적 부담 완화</label>
+                <label><input type="radio" name="찬성_이유" value="질환 인식 개선"> 탈모를 치료가 필요한 질환으로 보는 인식 개선</label>
+            </div>
+        </div>
+
+        <div class="question-group">
+            <span class="question-title">4. 반대한다면 가장 큰 이유는 무엇입니까?</span>
+            <div class="radio-group">
+                <label><input type="radio" name="반대_이유" value="건보 재정 부담"> 건강보험 재정 부담 우려</label>
+                <label><input type="radio" name="반대_이유" value="우선순위 문제"> 중증·희귀질환 등 다른 치료의 우선순위가 더 높음</label>
+                <label><input type="radio" name="반대_이유" value="미용 목적 우려"> 미용 목적 사용과 치료 목적 구분이 어려움</label>
+                <label><input type="radio" name="반대_이유" value="대상 기준 모호"> 급여 대상 기준 설정이 어렵거나 모호함</label>
+            </div>
+        </div>
+
+        <div class="question-group">
+            <span class="question-title">5. 급여화가 필요하다면 어떤 대상부터 적용하는 것이 적절하다고 보십니까?</span>
+            <div class="radio-group">
+                <label><input type="radio" name="우선_대상" value="중증 탈모 환자" required> 중증 탈모 환자</label>
+                <label><input type="radio" name="우선_대상" value="질환성 탈모 환자"> 원형탈모 등 질환성 탈모 환자</label>
+                <label><input type="radio" name="우선_대상" value="연령·소득 기준 대상"> 연령·소득 기준에 따른 일부 대상</label>
+                <label><input type="radio" name="우선_대상" value="전체 확대"> 의학적 필요성이 확인된 전체 환자</label>
+                <label><input type="radio" name="우선_대상" value="급여화 불필요"> 급여화가 필요하지 않다</label>
+            </div>
+        </div>
+
+        <div class="question-group">
+            <span class="question-title">6. 탈모약 급여화 논의에서 가장 중요하게 고려해야 할 기준은 무엇이라고 보십니까?</span>
+            <div class="radio-group">
+                <label><input type="radio" name="중요_기준" value="의학적 필요성" required> 의학적 필요성</label>
+                <label><input type="radio" name="중요_기준" value="건보 재정 영향"> 건강보험 재정 영향</label>
+                <label><input type="radio" name="중요_기준" value="환자 삶의 질"> 환자의 삶의 질</label>
+                <label><input type="radio" name="중요_기준" value="급여 대상 기준 명확성"> 급여 대상 기준의 명확성</label>
+            </div>
+        </div>
+
+        <div class="question-group">
+            <span class="question-title">7. 탈모약 급여화에 대한 의견을 자유롭게 남겨주세요.</span>
+            <textarea name="자유_의견" rows="5" placeholder="찬성·반대 이유, 급여 대상 기준, 정책 제언 등을 자유롭게 적어주세요."></textarea>
+        </div>
+
+        <button type="submit" class="submit-btn" id="submit-btn">의견 제출하기</button>
+    </form>
+</div>
+
+<script>
+const form = document.getElementById('survey-form');
+const btn = document.getElementById('submit-btn');
+
+form.addEventListener('submit', e => {
+    e.preventDefault();
+    btn.disabled = true;
+    btn.innerText = '전송 중...';
+
+    fetch(form.action, {
+        method: 'POST',
+        body: new FormData(form),
+        mode: 'no-cors'
+    })
+    .then(() => {
+        alert('의견이 접수되었습니다. 참여해 주셔서 감사합니다!');
+        form.reset();
+        btn.disabled = false;
+        btn.innerText = '의견 제출하기';
+    })
+    .catch(() => {
+        alert('전송 중 오류가 발생했습니다. 다시 시도해 주세요.');
+        btn.disabled = false;
+        btn.innerText = '의견 제출하기';
+    });
+});
+</script>
+</body>
+</html>
